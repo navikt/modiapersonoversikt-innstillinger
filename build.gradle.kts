@@ -1,7 +1,7 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
-val kotlinVersion = "2.4.21"
+val kotlinVersion = "2.5.0"
 val ktorVersion = "3.6.2"
 val prometheusVersion = "1.18.0"
 val logbackVersion = "1.6.8"
@@ -12,7 +12,7 @@ val hikariVersion = "7.1.0"
 val postgresVersion = "42.7.15"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     application
     idea
 }
