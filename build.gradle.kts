@@ -2,12 +2,12 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 val kotlinVersion = "2.5.0"
-val ktorVersion = "3.6.2"
-val prometheusVersion = "1.18.0"
-val logbackVersion = "1.6.8"
+val ktorVersion = "3.6.3"
+val prometheusVersion = "1.18.1"
+val logbackVersion = "1.6.10"
 val logstashVersion = "9.0"
 val modiaCommonVersion = "1.2026.08.06-12.11-d922f6248916"
-val flywayVersion = "13.14.0"
+val flywayVersion = "13.15.0"
 val hikariVersion = "7.1.0"
 val postgresVersion = "42.7.15"
 
@@ -48,8 +48,8 @@ idea {
 dependencies {
     constraints {
         implementation("com.google.guava:guava:33.8.0-jre")
-        implementation("tools.jackson.core:jackson-core:3.3.0")
-        implementation("tools.jackson.core:jackson-databind:3.3.0")
+        implementation("tools.jackson.core:jackson-core:3.3.1")
+        implementation("tools.jackson.core:jackson-databind:3.3.1")
     }
 
     implementation(kotlin("stdlib"))
@@ -63,7 +63,7 @@ dependencies {
 
     implementation("io.ktor:ktor-server-content-negotiation:$ktorVersion")
     implementation("io.ktor:ktor-serialization-jackson:$ktorVersion")
-    implementation("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.23.0")
+    implementation("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.23.1")
 
     implementation("io.ktor:ktor-server-metrics-micrometer:$ktorVersion")
     implementation("io.micrometer:micrometer-registry-prometheus:$prometheusVersion")
